@@ -1,4 +1,3 @@
-
 class WordDictionary {
 public:
 
